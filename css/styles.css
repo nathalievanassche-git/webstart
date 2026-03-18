@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+body {
+  margin:0;
+  padding:0;
+  background-color: #f4f7fb;
+  font-family: "Open Sans", sans-serif;
+  color: #222;
+}
+
+/* Titres */
+
+header {
+	 margin: 0;
+	 background-image:url(../images/header.jpg);
+	 color: white;
+}
+header h2 {
+	color: white;
+}
+
+h1 {
+  text-align: center;
+  padding: 1.2em;
+  margin: 0;
+}
+
+h2 {
+   color: #1d3557;
+   font-family: "Miniver", cursive;
+}
+
+#subbanner {
+	padding:1% 2%;
+	/* border-bottom:1px solid #457b9d; */
+}
+
+nav ul li {
+	display:inline-block;
+	text-align:center;
+	list-style: none;
+	 padding: 10px 18px;
+  background-color: #457b9d;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+nav ul li a {
+ 
+	  color: white;
+	  text-decoration: none;
+	  font-weight: bold;
+}
+
+nav ul li:hover {
+	 background-color: #1d3557;
+	
+}
+
+nav ul {
+	text-align:center;
+}
+
+.btn-haut {
+  padding: 10px 18px;
+  background-color: #457b9d;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-haut:hover {
+	 background-color: #1d3557;
+	
+}
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+figure {
+	
+	text-align:center;
+}
+.important {
+  color: #e63946;
+  font-weight: bold;
+}/* Style global */
+
+/* Intervenants */
+
+.grille-flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.carte {
+  flex: 1 1 250px;
+  background-color: white;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+/* Tableau */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #457b9d;
+  color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.6em;
+  text-align: center;
+}
+
+/* Formulaire */
+fieldset {
+  border: 2px solid #457b9d;
+   border-radius: 8px;
+  margin-bottom: 15px;
+  padding: 15px;
+}
+
+legend {
+  font-weight: bold;
+  color: #1d3557;
+}
+
+/* Champs */
+input, select, textarea {
+  border-radius: 5px;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Footer */
+footer {
+	text-align:center;
+	margin: 0;
+	background-image:url(../images/header.jpg);
+	color: white;
+	line-height:5em;
+
+}
